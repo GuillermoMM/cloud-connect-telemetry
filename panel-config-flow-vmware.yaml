@@ -333,7 +333,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-1:eth1:leaf-1:ethernet-1/5/2:
-    dataRef: oper-state:server-1:eth1
+    dataRef: oper-state:leaf-1:ethernet-1/5/2
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-1:eth1:leaf-1:ethernet-1/5/2:
@@ -342,7 +342,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-1:eth2:leaf-2:ethernet-1/5/2:
-    dataRef: oper-state:server-1:eth2
+    dataRef: oper-state:leaf-2:ethernet-1/5/2
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-1:eth2:leaf-2:ethernet-1/5/2:
@@ -351,7 +351,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-1:eth3:leaf-3:ethernet-1/10:
-    dataRef: oper-state:server-1:eth3
+    dataRef: oper-state:leaf-3:ethernet-1/10
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-1:eth3:leaf-3:ethernet-1/10:
@@ -360,7 +360,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-1:eth4:leaf-4:ethernet-1/10:
-    dataRef: oper-state:server-1:eth4
+    dataRef: oper-state:leaf-4:ethernet-1/10
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-1:eth4:leaf-4:ethernet-1/10:
@@ -369,7 +369,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-2:eth1:leaf-1:ethernet-1/5/3:
-    dataRef: oper-state:server-2:eth1
+    dataRef: oper-state:leaf-1:ethernet-1/5/3
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-2:eth1:leaf-1:ethernet-1/5/3:
@@ -378,7 +378,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-2:eth2:leaf-2:ethernet-1/5/3:
-    dataRef: oper-state:server-2:eth2
+    dataRef: oper-state:leaf-2:ethernet-1/5/3
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-2:eth2:leaf-2:ethernet-1/5/3:
@@ -387,7 +387,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-2:eth3:leaf-3:ethernet-1/11:
-    dataRef: oper-state:server-2:eth3
+    dataRef: oper-state:leaf-3:ethernet-1/11
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-2:eth3:leaf-3:ethernet-1/11:
@@ -396,7 +396,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-2:eth4:leaf-4:ethernet-1/11:
-    dataRef: oper-state:server-2:eth4
+    dataRef: oper-state:leaf-4:ethernet-1/11
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-2:eth4:leaf-4:ethernet-1/11:
@@ -405,7 +405,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-3:eth1:leaf-1:ethernet-1/8/1:
-    dataRef: oper-state:server-3:eth1
+    dataRef: oper-state:leaf-1:ethernet-1/8/1
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-3:eth1:leaf-1:ethernet-1/8/1:
@@ -414,7 +414,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-3:eth2:leaf-1:ethernet-1/8/2:
-    dataRef: oper-state:server-3:eth2
+    dataRef: oper-state:leaf-1:ethernet-1/8/2
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-3:eth2:leaf-1:ethernet-1/8/2:
@@ -423,7 +423,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-3:eth3:leaf-2:ethernet-1/6/3:
-    dataRef: oper-state:server-3:eth3
+    dataRef: oper-state:leaf-2:ethernet-1/6/3
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-3:eth3:leaf-2:ethernet-1/6/3:
@@ -432,7 +432,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-3:eth4:leaf-2:ethernet-1/8/4:
-    dataRef: oper-state:server-3:eth4
+    dataRef: oper-state:leaf-2:ethernet-1/8/4
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-3:eth4:leaf-2:ethernet-1/8/4:
