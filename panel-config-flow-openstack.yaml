@@ -297,7 +297,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-2:eth3:leaf-3:ethernet-1/2:
-    dataRef: oper-state:server-2:eth3
+    dataRef: oper-state:leaf-3:ethernet-1/17
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-2:eth3:leaf-3:ethernet-1/2:
@@ -306,7 +306,7 @@ cells:
     strokeColor:
       thresholds: *thresholds-traffic
   server-2:eth4:leaf-4:ethernet-1/2:
-    dataRef: oper-state:server-2:eth4
+    dataRef: oper-state:leaf-4:ethernet-1/17
     fillColor:
       thresholds: *thresholds-operstate
   link_id:server-2:eth4:leaf-4:ethernet-1/2:
